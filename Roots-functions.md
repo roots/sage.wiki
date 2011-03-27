@@ -65,6 +65,27 @@ Instead of seeing `http://sitename.com/` all over your source we've made mostly 
 #### Cleaner search URLs
 Thanks to [Mark Jaquith's Nice Search](http://txfx.net/wordpress-plugins/nice-search/) searches are now `/search/query/` instead of `/?s=query`
 
+#### Cleaner wp_head
+* Feed links removed
+* index/prev/next rel links removed
+* Generator removed
+* Shortlink removed
+* Output of meta robots cleaned up
+* Output of canonical rel cleaned up
+* l10n.js deregistered
+* jQuery manually loaded
+* Gallery CSS and recent comments CSS removed
+
+#### Cleaner [gallery]
+* Now using `<figure>` and `<figcaption`>
+* Links to file by default instead of attachment page
+
+#### Remove dashboard widgets
+* Incoming links
+* Plugins
+* WordPress Blog
+* WordPress News
+
 ### includes/roots-htaccess.php
 
 We're manually including [most of] the HTML5 Boilerplate `.htaccess` file. In the future this will be added to the theme settings.
