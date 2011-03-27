@@ -59,6 +59,9 @@ Currently we're only using this to stop the All in One SEO plugin from adding co
 * `/wp-content/themes/roots/img/` rewrites to `/img/`
 * `/wp-content/plugins/` rewrites to `/plugins/`
 
+#### Root relative URLs
+Instead of seeing `http://sitename.com/` all over your source we've made mostly everything root relative
+
 #### Cleaner search URLs
 Thanks to [Mark Jaquith's Nice Search](http://txfx.net/wordpress-plugins/nice-search/) searches are now `/search/query/` instead of `/?s=query`
 
