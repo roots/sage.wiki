@@ -1,2 +1,7 @@
 * [CSS Tricks WordPress Snippets](http://css-tricks.com/snippets/wordpress/)
 * [Code Collective WordPress Snippets](http://code.hyperspatial.com/category/all-code/wordpress-code/)
+
+***
+* [Add an excerpt box for pages](http://wordpress.stackexchange.com/questions/1567/best-collection-of-code-for-your-functions-php-file/1632#1632)
+* [Customize the Dashboard](http://wordpress.stackexchange.com/questions/1567/best-collection-of-code-for-your-functions-php-file/3132#3132)
+* [Unregister WP Default Widgets](http://wordpress.stackexchange.com/questions/1567/best-collection-of-code-for-your-functions-php-file/4065#4065)
