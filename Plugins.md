@@ -1,3 +1,4 @@
+* [**WP Super Cache**](http://wordpress.org/extend/plugins/wp-super-cache/)
 * [**Gravity Forms**](http://www.rootstheme.com/gravity-forms/)
 * [All in One SEO Pack](http://wordpress.org/extend/plugins/all-in-one-seo-pack/)
 * [Google XML Sitemaps](http://wordpress.org/extend/plugins/google-sitemap-generator/)
@@ -11,3 +12,5 @@
 * [WP-Mail-SMTP](http://wordpress.org/extend/plugins/wp-mail-smtp/)
 * [WP-PageNavi](http://wordpress.org/extend/plugins/wp-pagenavi/)
 * [Yoast Breadcrumbs](http://wordpress.org/extend/plugins/breadcrumbs/)
+* [Analytics360 by MailChimp](http://wordpress.org/extend/plugins/analytics360/)
+
