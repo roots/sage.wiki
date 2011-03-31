@@ -3,7 +3,7 @@
 * [All in One SEO Pack](http://wordpress.org/extend/plugins/all-in-one-seo-pack/)
 * [Google XML Sitemaps](http://wordpress.org/extend/plugins/google-sitemap-generator/)
 * [MapPress Easy Google Maps](http://wordpress.org/extend/plugins/mappress-google-maps-for-wordpress/)
-* [Multiple Content Blocks](http://wordpress.org/extend/plugins/multiple-content-blocks/)
+* [MultiEdit Blocks](http://blog.page.ly/multiedit-plugin/)
 * [Multiple Template Images](http://wordpress.org/extend/plugins/multiple-template-images/)
 * [Page Links To](http://wordpress.org/extend/plugins/page-links-to/)
 * [WordPress Database Backup](http://wordpress.org/extend/plugins/wp-db-backup/)
