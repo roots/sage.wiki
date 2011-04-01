@@ -39,6 +39,7 @@ See [[Theme Activation]]
 ### includes/roots-options.php
 Roots theme settings [(see screenshot)](http://www.rootstheme.com/img/roots-settings.png) currently include the ability to:
 
+* Select between Blueprint or 960gs (12, 16 or 24 columns)
 * Set the classes for your main content area and your sidebar
 * Add your Google Analytics ID
 * Show post author on all posts
