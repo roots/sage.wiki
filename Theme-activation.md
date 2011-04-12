@@ -11,7 +11,7 @@ When you activate Roots we'll automatically create a page called **Home** with f
 If your site isn't going to have a static homepage and instead will be showing your latest posts, you'll need to go into the Reading Settings after theme activation and change this.
 
 ### Automatically set the permalink structure
-Roots will automatically set the permalink structure to `/%year%/%postname%/`. In previous versions we used `/%category%/%postname%/` but due to performance reasons. More information can be found on the WordPress Codex under [Using Permalinks](http://codex.wordpress.org/Using_Permalinks#Structure_Tags).
+Roots will automatically set the permalink structure to `/%year%/%postname%/`. In previous versions we used `/%category%/%postname%/` but changed due to performance reasons. More information can be found on the WordPress Codex under [Using Permalinks](http://codex.wordpress.org/Using_Permalinks#Structure_Tags).
 
 This can be changed at anytime from the Permalinks page, but anytime you re-activate the theme it'll set it back to `/%year%/%postname%/`.
 
