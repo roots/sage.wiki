@@ -11,5 +11,6 @@ Roots is a starting WordPress theme made for developers that's based on HTML5 Bo
 * [[Roots Functions]] - A look into the Roots `functions.php` and all the files that it references
 
 ### Customizing
+* [[Child Theme]] - Details on how to use roots with a child theme
 * [[Snippets]] - Useful WordPress PHP snippets for your template files
 * [[Plugins]] - Recommended and useful WordPress plugins
