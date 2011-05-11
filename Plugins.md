@@ -13,4 +13,4 @@
 * [WP-PageNavi](http://wordpress.org/extend/plugins/wp-pagenavi/)
 * [Yoast Breadcrumbs](http://wordpress.org/extend/plugins/breadcrumbs/)
 * [Analytics360 by MailChimp](http://wordpress.org/extend/plugins/analytics360/)
-
+* [Front-end Editor](http://scribu.net/wordpress/front-end-editor)
