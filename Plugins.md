@@ -16,3 +16,4 @@
 * [Analytics360 by MailChimp](http://wordpress.org/extend/plugins/analytics360/)
 * [Front-end Editor](http://scribu.net/wordpress/front-end-editor)
 * [W3 Total Cache](http://wordpress.org/extend/plugins/w3-total-cache/)
+* [Simple Footnotes](http://wordpress.org/extend/plugins/simple-footnotes/)
