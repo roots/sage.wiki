@@ -12,5 +12,7 @@
 * [WP-Mail-SMTP](http://wordpress.org/extend/plugins/wp-mail-smtp/)
 * [WP-PageNavi](http://wordpress.org/extend/plugins/wp-pagenavi/)
 * [Yoast Breadcrumbs](http://wordpress.org/extend/plugins/breadcrumbs/)
+* [Yoast WordPress SEO](http://yoast.com/wordpress/seo/)
 * [Analytics360 by MailChimp](http://wordpress.org/extend/plugins/analytics360/)
 * [Front-end Editor](http://scribu.net/wordpress/front-end-editor)
+* [W3 Total Cache](http://wordpress.org/extend/plugins/w3-total-cache/)
