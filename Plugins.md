@@ -1,4 +1,4 @@
-* [**WP Super Cache**](http://wordpress.org/extend/plugins/wp-super-cache/)
+* [**WP Super Cache**](http://wordpress.org/extend/plugins/wp-super-cache/) 
 * [**Gravity Forms**](http://www.rootstheme.com/gravity-forms/)
 * [All in One SEO Pack](http://wordpress.org/extend/plugins/all-in-one-seo-pack/)
 * [Google XML Sitemaps](http://wordpress.org/extend/plugins/google-sitemap-generator/)
@@ -17,3 +17,4 @@
 * [Front-end Editor](http://scribu.net/wordpress/front-end-editor)
 * [W3 Total Cache](http://wordpress.org/extend/plugins/w3-total-cache/)
 * [Simple Footnotes](http://wordpress.org/extend/plugins/simple-footnotes/)
+* [Post Types Order](http://wordpress.org/extend/plugins/post-types-order/)
