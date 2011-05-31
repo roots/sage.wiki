@@ -20,3 +20,4 @@
 * [Post Types Order](http://wordpress.org/extend/plugins/post-types-order/)
 * [Custom Metaboxes and Fields](https://github.com/jaredatch/Custom-Metaboxes-and-Fields-for-WordPress)
 * [WPAlchemy MetaBox PHP Class](http://www.farinspace.com/wpalchemy-metabox/)
+* [Taxonomy Images](http://wordpress.org/extend/plugins/taxonomy-images/)
