@@ -1,6 +1,6 @@
 ## Roots is a starting WordPress theme made for developers that’s based on HTML5 Boilerplate, Blueprint CSS, 960 Grid System and Starkers that will help you rapidly create brochure sites and blogs.
 
-If you've never heard of HTML5 Boilerplate or Blueprint CSS then you should dive into these resources:
+If you've never heard of HTML5 Boilerplate or the included CSS grid systems then you should dive into these resources:
 
 ### HTML5 Boilerplate
 * [HTML5 Boilerplate](http://html5boilerplate.com/)
@@ -17,4 +17,4 @@ If you've never heard of HTML5 Boilerplate or Blueprint CSS then you should dive
 
 ### 960 Grid System
 * [960 Grid System](http://960.gs/)
-* [960 Grid System - Grid Generator](http://www.spry-soft.com/grids/)
+* [960 Grid System Grid Generator](http://www.spry-soft.com/grids/)
