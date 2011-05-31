@@ -27,32 +27,24 @@ Allow: /wp-content/uploads
 Allow: /assets
 ```
 
-### includes/roots-activation.php
+### inc/roots-activation.php
 See [[Theme Activation]]
 
-### includes/roots-admin.php
+### inc/roots-admin.php
 * set CSS and JS to be included that's used throughout the WordPress admin
 * add an admin notification if your site is using the default WordPress tagline (you'll want to always update that since it's used in the RSS feed)
 * only keep up to 5 post revisions to avoid DB bloat
 * allow more tags in TinyMCE including `<iframe>`
 
-### includes/roots-options.php
-Roots theme settings [(see screenshot)](http://www.rootstheme.com/img/roots-settings.png) currently include the ability to:
+### inc/roots-options.php
+Roots theme settings currently include the ability to:
 
-* Select between Blueprint or 960gs (12, 16 or 24 columns)
+* Select between Blueprint, 960.gs, and the other included grid frameworks
 * Set the classes for your main content area and your sidebar
 * Add your Google Analytics ID
 * Show post author on all posts
-* Add official Twitter button to posts
-* Add official Facebook and Twitter buttons to footer
-* Show vCard in footer
 
-### includes/roots-ob.php
-Thanks to a function created by [Dagon Design](http://www.dagondesign.com/articles/wordpress-hook-for-entire-page-using-output-buffering/) we can hook into the entire HTML output.
-
-Currently we're only using this to stop the All in One SEO plugin from adding comments into wp_head.
-
-### includes/roots-cleanup.php
+### inc/roots-cleanup.php
 
 #### Clean URLs for assets
 * `/wp-content/themes/roots/css/` rewrites to `/css/`
@@ -87,8 +79,20 @@ Thanks to [Mark Jaquith's Nice Search](http://txfx.net/wordpress-plugins/nice-se
 * WordPress Blog
 * WordPress News
 
-### includes/roots-htaccess.php
+### inc/roots-htaccess.php
 
 We're manually including [most of] the HTML5 Boilerplate `.htaccess` file. In the future this will be added to the theme settings.
 
 If your `.htaccess` file isn't writable we throw an admin notice.
+
+### inc/roots-hooks.php
+Read about Hooks, Actions and Filters at the (http://codex.wordpress.org/Plugin_API#Hooks.2C_Actions_and_Filters)[WordPress Codex]
+
+### inc/roots-actions.php
+Read about Hooks, Actions and Filters at the (http://codex.wordpress.org/Plugin_API#Hooks.2C_Actions_and_Filters)[WordPress Codex]
+
+### inc/roots-widgets.php
+You can put your custom widgets in this file. Currently we've included just a vCard widget (which used to be hardcoded into `footer.php`)
+
+### inc/roots-custom.php
+Place your custom functions in this file
