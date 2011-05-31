@@ -46,7 +46,7 @@ and on the default Hello world! post
 All that's going on in here is adding support for widgets on the sidebar.
 
 ### footer.php
-The Roots theme options page has settings to show Facebook and Twitter icons along with vCard information in the footer. If none of those are enabled then nothing will be shown except for the default copyright that shows the current year and sitename.
+`footer.php` contains a widget area and simply shows the default copyright that shows the current year and sitename.
 
 ### functions.php
 See [[Roots Functions]]
