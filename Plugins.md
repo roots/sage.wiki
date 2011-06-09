@@ -21,3 +21,4 @@
 * [Custom Metaboxes and Fields](https://github.com/jaredatch/Custom-Metaboxes-and-Fields-for-WordPress)
 * [WPAlchemy MetaBox PHP Class](http://www.farinspace.com/wpalchemy-metabox/)
 * [Taxonomy Images](http://wordpress.org/extend/plugins/taxonomy-images/)
+* [Posts 2 Posts](http://scribu.net/wordpress/posts-to-posts)
