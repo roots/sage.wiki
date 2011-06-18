@@ -1,5 +1,6 @@
 * [**WP Super Cache**](http://wordpress.org/extend/plugins/wp-super-cache/) 
 * [**Gravity Forms**](http://www.rootstheme.com/gravity-forms/)
+* [**WPML**](http://www.rootstheme.com/wpml/)
 * [All in One SEO Pack](http://wordpress.org/extend/plugins/all-in-one-seo-pack/)
 * [Google XML Sitemaps](http://wordpress.org/extend/plugins/google-sitemap-generator/)
 * [MapPress Easy Google Maps](http://wordpress.org/extend/plugins/mappress-google-maps-for-wordpress/)
