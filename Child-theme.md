@@ -2,13 +2,14 @@ Support for child themes was a popular request ([#18](https://github.com/retlehs
 
 Using a child theme would allow you to keep Roots intact and up to date, while customizing it. There is a tradeoff however. One of the philosophies behind Roots is to be clean and simple which is why we rewrite URLs in the form of `/wp-content/themes/roots/` to `/css`, `/js`, etc. Unfortunately, this doesn't work with child themes.
 
-Roots will automatically detect if the active theme is a child theme. If it is, the clean URL rewriting will be disabled and `get_stylesheet_directory_uri()` and `get_stylesheet_uri` will work as usual.
+Roots will automatically detect if the active theme is a child theme. If it is, the clean URL rewriting will be disabled and `get_stylesheet_directory_uri()` and `get_stylesheet_uri()` will work as usual.
 
 Default WordPress behaviour is only the child theme's style.css is loaded. They suggest you use @import to load the parent's style.css if needed. However, @import is bad for performance and shouldn't be used.
 
 Default roots behaviour is to include the following CSS in this order:
 
 `themes/roots/style.css`
+
 `themes/<child>/style.css`
 
 To modify this, look in `themes/roots/inc/roots-action.php` for the `roots_get_stylesheets` function. You can easily modify what CSS you want loaded and is what order for child themes.
