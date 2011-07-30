@@ -2,14 +2,17 @@ Support for child themes was a popular request ([#18](https://github.com/retlehs
 
 Using a child theme would allow you to keep Roots intact and up to date, while customizing it. There is a tradeoff however. One of the philosophies behind Roots is to be clean and simple which is why we rewrite URLs in the form of `/wp-content/themes/roots/` to `/css`, `/js`, etc. Unfortunately, this doesn't work with child themes.
 
-Roots will automatically detect if the active theme is a child theme. If it is, the clean URL rewriting will be disabled and `get_stylesheet_directory_uri()` will work as usual.
+Roots will automatically detect if the active theme is a child theme. If it is, the clean URL rewriting will be disabled and `get_stylesheet_directory_uri()` and `get_stylesheet_uri` will work as usual.
 
-By default, [header.php](https://github.com/retlehs/roots/blob/master/header.php) includes CSS and JS files from Roots. To reference files from roots (the parent theme), use `get_template_directory_uri()`. For your child theme, use `get_stylesheet_directory_uri()`. 
+Default WordPress behaviour is only the child theme's style.css is loaded. They suggest you use @import to load the parent's style.css if needed. However, @import is bad for performance and shouldn't be used.
 
-Usually, child themes work by overwriting the parent's CSS file (this is because `get_stylesheet_directory_uri()` points to the child theme's URI instead of the parent's). One of Roots' main benefits is the default stylesheet we include. To preserve this, it will always be included by default and will not be overwritten. There's a few solutions to this:
+Default roots behaviour is to include the following CSS in this order:
 
-* Edit [functions.php](https://github.com/retlehs/roots/blob/master/functions.php) so that it isn't included
-* Edit the actual Roots `style.css` file to remove/change whatever defaults you want
-* Just redeclare CSS in the child's `style.css` and use the **cascading** feature of CSS
+`themes/roots/style.css`
+`themes/<child>/style.css`
+
+To modify this, look in `themes/roots/inc/roots-action.php` for the `roots_get_stylesheets` function. You can easily modify what CSS you want loaded and is what order for child themes.
+
+To reference files from roots (the parent theme), use `get_template_directory_uri()`. For your child theme, use `get_stylesheet_directory_uri()`.
 
 For more information, view WordPress' documentation on them: [[http://codex.wordpress.org/Child_Themes]]
