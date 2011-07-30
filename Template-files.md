@@ -52,7 +52,7 @@ All that's going on in here is adding support for widgets on the sidebar.
 See [[Roots Functions]]
 
 ### front-page.php
-`front-page.php` is the default template for the Home page. If you change your site Reading Settings to show your latest posts instead of a static page, then `index.php` is the file that you'll want to edit for your homepage.
+During [[Theme Activation]] we create a page called Home and set it to be the static frontpage in the Reading Settings. `front-page.php` is the default template for the Home page. If you change your Reading Settings to show your latest posts instead of a static page, then you'll first want to delete `front-page.php` and then `index.php` will be used for your homepage.
 
 ### archive.php
 `archive.php` is used for archives, categories, tags, etc. Refer to the WordPress [Template Hierarchy](http://codex.wordpress.org/Template_Hierarchy) to find out if you need to create other files based on `archive.php` to handle other areas. `archive.php` simply calls **The Loop** or `loop.php`.
