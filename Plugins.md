@@ -23,3 +23,5 @@
 * [WPAlchemy MetaBox PHP Class](http://www.farinspace.com/wpalchemy-metabox/)
 * [Taxonomy Images](http://wordpress.org/extend/plugins/taxonomy-images/)
 * [Posts 2 Posts](http://scribu.net/wordpress/posts-to-posts)
+* [WordPress Domain Changer](https://github.com/veloper/WordPress-Domain-Changer)
+* [Query Multiple Taxonomies](http://wordpress.org/extend/plugins/query-multiple-taxonomies/)
