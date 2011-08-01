@@ -12,3 +12,4 @@
 * [Unregister WP Default Widgets](http://wordpress.stackexchange.com/questions/1567/best-collection-of-code-for-your-functions-php-file/4065#4065)
 * [Easily display post titles with a custom length](http://www.wprecipes.com/easily-display-post-titles-with-a-custom-length)
 * [Add a search form to a navigation menu](http://vanweerd.com/enhancing-your-wordpress-3-menus/#add_search)
+* [Edit post links](https://twitter.com/#!/davatron5000/status/83641289945526272)
