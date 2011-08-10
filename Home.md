@@ -15,6 +15,10 @@ Roots is a starting WordPress theme made for developers that's based on HTML5 Bo
 * [[Snippets]] - Useful WordPress PHP snippets for your template files
 * [[Plugins]] - Recommended and useful WordPress plugins
 
-***
 
-* [[Nginx]] - Add these rewrites to properly use Roots on Nginx
+#### Alternate Web server configuration
+
+Roots adds onto Apache's `.htaccess` for clean URL rewrites. If you're using not using Apache then reference the pages below for the correct server configuration:
+
+* [[Nginx]]
+* [[Lighttpd]]
