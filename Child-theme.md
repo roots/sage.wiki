@@ -1,3 +1,5 @@
+**Note: You must activate Roots itself before using a child theme. See [#162](https://github.com/retlehs/roots/issues/18).**
+
 Support for child themes was a popular request ([#18](https://github.com/retlehs/roots/issues/18)) and Roots is now compatible with them.
 
 Using a child theme would allow you to keep Roots intact and up to date, while customizing it. There is a tradeoff however. One of the philosophies behind Roots is to be clean and simple which is why we rewrite URLs in the form of `/wp-content/themes/roots/` to `/css`, `/js`, etc. Unfortunately, this doesn't work with child themes.
