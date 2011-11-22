@@ -4,11 +4,11 @@ If you've never heard of HTML5 Boilerplate or the included CSS grid systems then
 
 ### HTML5 Boilerplate
 * [HTML5 Boilerplate](http://html5boilerplate.com/)
-* [HTML5 Boilerplate Documentation](https://github.com/paulirish/html5-boilerplate/wiki)
-* [The markup](https://github.com/paulirish/html5-boilerplate/wiki/The-markup)
-* [FAQs](https://github.com/paulirish/html5-boilerplate/wiki/FAQs)
-* [Make it better](https://github.com/paulirish/html5-boilerplate/wiki/Make-it-better)
-* [.htaccess](https://github.com/paulirish/html5-boilerplate/wiki/.htaccess)
+* [HTML5 Boilerplate Documentation](https://github.com/h5bp/html5-boilerplate/wiki)
+* [The markup](https://github.com/h5bp/html5-boilerplate/wiki/The-markup)
+* [FAQs](https://github.com/h5bp/html5-boilerplate/wiki/FAQs)
+* [Make it better](https://github.com/h5bp/html5-boilerplate/wiki/Make-it-better)
+* [.htaccess](https://github.com/h5bp/html5-boilerplate/wiki/.htaccess)
 
 ### Blueprint CSS
 * [Blueprint CSS](http://www.blueprintcss.org/)
