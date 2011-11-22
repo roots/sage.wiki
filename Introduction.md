@@ -8,7 +8,7 @@ If you've never heard of HTML5 Boilerplate or the included CSS grid systems then
 * [The markup](https://github.com/h5bp/html5-boilerplate/wiki/The-markup)
 * [FAQs](https://github.com/h5bp/html5-boilerplate/wiki/FAQs)
 * [Make it better](https://github.com/h5bp/html5-boilerplate/wiki/Make-it-better)
-* [.htaccess](https://github.com/h5bp/html5-boilerplate/wiki/.htaccess)
+* [.htaccess](https://github.com/h5bp/html5-boilerplate/wiki/htaccess)
 
 ### Blueprint CSS
 * [Blueprint CSS](http://www.blueprintcss.org/)
