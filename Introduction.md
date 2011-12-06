@@ -1,4 +1,4 @@
-## Roots is a starting WordPress theme made for developers that’s based on HTML5 Boilerplate, Blueprint CSS, 960 Grid System and Starkers that will help you rapidly create brochure sites and blogs.
+## Roots is a starting WordPress theme made for developers that's based on HTML5 Boilerplate, Starkers, and popular CSS frameworks.
 
 If you've never heard of HTML5 Boilerplate or the included CSS grid systems then you should dive into these resources:
 
