@@ -1,3 +1,24 @@
+### 4.0.0: January 4th, 2012
+<ul>
+  <li>Added theme activation options</li>
+  <li>HTML5 Boilerplate updates</li>
+  <li>Added CSS frameworks: Bootstrap, Foundation</li>
+  <li>Added translations: Dutch, Italian, Macedonian, German, Finnish, Danish, Spanish, and Turkish</li>
+  <li>Updated jQuery</li>
+  <li>Removed included jQuery plugins</li>
+  <li>Cleaned up whitespace, switched to two spaces for tabs</li>
+  <li>Cleaned up <code>body_class()</code> some more with <code>roots_body_class()</code>
+  <li>Post meta information is now displayed using a function (similar to Twenty Eleven)</li>
+  <li>Bugfixes for 1140 options</li>
+  <li>Added first and last classes to widgets</li>
+  <li>Fixed bug with initial options save</li>
+  <li>Removed page templates for sitemap and listing subpages</li>
+  <li>Child themes can now unregister sidebars</li>
+  <li>Added fix for empty search query</li>
+  <li>Updated the README</li>
+  <li>Now blocking access to readme.html and license.txt to hide WordPress version information</li>
+</ul>
+
 ### 3.6.0: August 12th, 2011
 <ul>
   <li>HTML5 Boilerplate 2.0 updates</li>
