@@ -19,3 +19,18 @@ To modify this, look in `themes/roots/inc/roots-action.php` for the `roots_get_s
 To reference files from roots (the parent theme), use `get_template_directory_uri()`. For your child theme, use `get_stylesheet_directory_uri()`.
 
 For more information, view WordPress' documentation on them: [[http://codex.wordpress.org/Child_Themes]]
+
+## Filters & Actions
+
+If you want to override default Roots functionality for a filter or action, it may be necessary to add a priority (see #211). The 3rd argument to add_filter/add_action is the priority (default is 10).
+
+```php
+<?php add_action( $tag, $function_to_add, $priority, $accepted_args ); ?>
+<?php add_filter( $tag, $function_to_add, $priority, $accepted_args ); ?>
+```
+
+Priority:
+
+> Used to specify the order in which the functions associated with a particular action are executed. Lower numbers correspond with earlier execution, and functions with the same priority are executed in the order in which they were added to the action.
+
+Reference: http://codex.wordpress.org/Function_Reference/add_filter
