@@ -23,6 +23,8 @@ Instead of seeing `http://sitename.com/` all over your source we've made mostly 
 #### Cleaner search URLs
 Thanks to [Mark Jaquith's Nice Search](http://txfx.net/wordpress-plugins/nice-search/) searches are now `/search/query/` instead of `/?s=query`
 
+[Read this answer](http://wordpress.stackexchange.com/a/19211) on WordPress Stack Exchange for information on how to use the clean search URLs with query variables.
+
 #### Cleaner wp_head
 * Feed links removed
 * index/prev/next rel links removed
