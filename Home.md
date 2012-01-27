@@ -16,6 +16,7 @@
 * [[Child Theme]] - Details on how to use Roots with child themes
 * [[Snippets]] - Useful WordPress PHP snippets for your template files
 * [[Plugins]] - Recommended and useful WordPress plugins
+* [[Compass]] - Details on how to use Roots with compass
 
 
 #### Alternate Web server configuration
