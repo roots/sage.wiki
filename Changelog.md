@@ -1,3 +1,29 @@
+### 5.0.0: February 5th, 2012
+<ul>
+  <li>Removed all frameworks except Bootstrap</li>
+  <li>Updated to Bootstrap 2.0</li>
+  <li>Removed <code>roots-options.php</code> and replaced with a more simple <code>roots-config.php</code></li>
+  <li>Now using Bootstrap markup on forms, page titles, image galleries, alerts and errors, post and comment navigation</li>
+  <li>Removed Roots styles from <code>style.css</code> and introduced <code>app.css</code> for site-specific CSS</li>
+  <li>Removed almost all previous default Roots styling</li>
+  <li>Latest updates from HTML5 Boilerplate</li>
+</ul>
+
+### 4.1.0: February 1st, 2012
+<ul>
+  <li>Updated translations</li>
+  <li>HTML5 Boilerplate updates</li>
+  <li>Fix for server 500 errors</li>
+  <li>Added <code>roots-scripts.php</code>, now using <code>wp_enqueue_script</code></li>
+  <li>Re-organized <code>roots-actions.php</code></li>
+  <li>Allow <code>&lt;script&gt;</code> tags in TinyMCE</li>
+  <li>Added full width class and search form to 404 template</li>
+  <li>Removed Blueprint CSS specific markup</li>
+  <li>Use Roots Nav Walker as default</li>
+  <li>Added author name and taxonomy name to archive template title</li>
+  <li>Added Full Width CSS class options</li>
+</ul>
+
 ### 4.0.0: January 4th, 2012
 <ul>
   <li>Added theme activation options</li>
