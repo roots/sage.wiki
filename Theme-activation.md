@@ -18,12 +18,12 @@ Instead of the default `/wp-content/uploads/` we tell WordPress to use simply `/
 Roots comes with two navigations by default: Primary and Utility. We create the menus, automatically set their locations, and then add all current pages to the Primary Navigation.
 
 ## Google Analytics
-Unlike previous versions of Roots theme, as of v5 there is no theme options page within the Wordpress Admin area. Instead, to add your (optional) Google Analytics code, edit this section of the inc/foots-config.php file like so: 
+Unlike previous versions of Roots theme, as of v5 there is no theme options page within the Wordpress Admin area. Instead, to add your (optional) Google Analytics code, edit this section of the **inc/roots-config.php** file like so: 
 ````
 define('GOOGLE_ANALYTICS_ID',  'YOUR CODE HERE');
 ````
 ## Adding additional JavaScript files to your theme
-The preferred option of loading additional JavaScript files is through the inc/roots-scripts.php file. For example, here we have amended the standard version of the file (as of v.5.0) to illustrate how to add an additional jQuery file, only if not in the Admin area and on a page called 'Page1', 'Page2' or 'Page3':
+The preferred option of loading additional JavaScript files is through the **inc/roots-scripts.php** file. For example, here we have amended the standard version of the file (as of v.5.0) to illustrate how to add an additional jQuery file, only if not in the Admin area and on a page called 'Page1', 'Page2' or 'Page3':
 
 ````
 function roots_scripts() {
@@ -40,3 +40,24 @@ function roots_scripts() {
   // end of changes to standard version of file
 }
 ````  
+## How to disable existing CSS styles (such as Bootstrap)
+If you want to remove the default styles that load with Roots, amend the following code in **inc/roots-actions.php**
+````
+function roots_get_stylesheets() {
+  $styles = '';
+  $styles .= stylesheet_link_tag('/style.css', 1);
+  //$styles .= stylesheet_link_tag('/bootstrap.css', 1);
+
+  if (BOOTSTRAP_RESPONSIVE) {
+    // $styles .= stylesheet_link_tag('/bootstrap-responsive.css', 1);
+  }
+
+  // $styles .= stylesheet_link_tag('/app.css', 1);
+
+  if (is_child_theme()) {
+    $styles .= "\t<link rel=\"stylesheet\" href=\"" . get_stylesheet_uri(). "\">\n";
+  }
+
+  echo $styles;
+}
+````
