@@ -16,3 +16,27 @@ Instead of the default `/wp-content/uploads/` we tell WordPress to use simply `/
 
 ### Automatically create the menus and set their locations
 Roots comes with two navigations by default: Primary and Utility. We create the menus, automatically set their locations, and then add all current pages to the Primary Navigation.
+
+## Google Analytics
+Unlike previous versions of Roots theme, as of v5 there is no theme options page within the Wordpress Admin area. Instead, to add your (optional) Google Analytics code, edit this section of the inc/foots-config.php file like so: 
+````
+define('GOOGLE_ANALYTICS_ID',  'YOUR CODE HERE');
+````
+## Adding additional JavaScript files to your theme
+The preferred option of loading additional JavaScript files is through the inc/roots-scripts.php file. For example, here we have amended the standard version of the file (as of v.5.0) to illustrate how to add an additional jQuery file, only if not in the Admin area and on a page called 'Page1', 'Page2' or 'Page3':
+
+````
+function roots_scripts() {
+  $template_uri = get_template_directory_uri();
+  wp_register_script('roots_plugins', ''.$template_uri.'/js/plugins.js', false, null, false);
+  wp_register_script('roots_script', ''.$template_uri.'/js/script.js', false, null, false);
+  wp_enqueue_script('roots_plugins');
+  wp_enqueue_script('roots_script');
+  // additional section to illustrate how to add additional JS files
+  if ( !is_admin() && is_page(array('Home','Design','Writing')) ) {
+  	wp_register_script('roots_list', ''.$template_uri.'/js/replaceList.js', false, null, false);
+  	wp_enqueue_script('roots_list');
+  }	
+  // end of changes to standard version of file
+}
+````  
