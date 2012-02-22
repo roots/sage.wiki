@@ -42,6 +42,7 @@ function roots_scripts() {
 ````  
 ## How to disable existing CSS styles (such as Bootstrap)
 If you want to remove the default styles that load with Roots, amend the following code in **inc/roots-actions.php**
+
 ````
 function roots_get_stylesheets() {
   $styles = '';
