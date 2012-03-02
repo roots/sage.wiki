@@ -14,8 +14,8 @@ Roots will automatically set the permalink structure to `/%postname%/`.
 ### Change the uploads folder and options
 Instead of the default `/wp-content/uploads/` we tell WordPress to use simply `/assets/` and to _not_ organize uploads by year and month.
 
-### Automatically create the menus and set their locations
-Roots comes with two navigations by default: Primary and Utility. We create the menus, automatically set their locations, and then add all current pages to the Primary Navigation.
+### Automatically create the menu and set it's location
+Roots comes with one navigation by default. We create the menu, automatically set it's location, and then add all current pages to the Navigation.
 
 ## Google Analytics
 Unlike previous versions of Roots theme, as of v5 there is no theme options page within the Wordpress Admin area. Instead, to add your (optional) Google Analytics code, edit this section of the **inc/roots-config.php** file like so: 
