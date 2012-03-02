@@ -6,14 +6,14 @@ Everything defined in functions.php is to add theme support for post thumbnails,
 ### inc/roots-activation.php
 See [[Theme Activation]]
 
-### inc/roots-options.php
-Roots theme settings currently include the ability to:
 
-* Select between Blueprint, 960.gs, and the other included grid frameworks
-* Set the classes for your main content area and your sidebar
-* Add your Google Analytics ID
-* Disable or enable the cleaner menu output
-* Enable or disable FOUT-B-Gone
+### inc/roots-config.php
+Unlike previous versions of Roots theme, as of v5 there is no theme options page within the Wordpress Admin area. Instead, several configuration settings have been added to the inc/roots-config.php file. These settings include:
+
+* Set your default post excerpt length
+* Enable or disable responsive styles
+* Set default classes
+* Enable and Set your Google Analytics ID
 
 ### inc/roots-cleanup.php
 
