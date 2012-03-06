@@ -25,3 +25,7 @@ Roots adds onto Apache's `.htaccess` for clean URL rewrites. If you're using not
 
 * [[Nginx]]
 * [[Lighttpd]]
+
+### Additional Help
+
+For more general questions, you may find the Roots Google group useful: http://groups.google.com/group/roots-theme 
