@@ -14,7 +14,7 @@ Default roots behaviour is to include the following CSS in this order:
 
 `themes/<child>/style.css`
 
-To modify this, look in `themes/roots/inc/roots-action.php` for the `roots_get_stylesheets` function. You can easily modify what CSS you want loaded and is what order for child themes.
+To modify this, look in `themes/roots/inc/roots-action.php` for the `roots_get_stylesheets` function. You can easily modify what CSS you want loaded and in what order for child themes.
 
 To reference files from roots (the parent theme), use `get_template_directory_uri()`. For your child theme, use `get_stylesheet_directory_uri()`.
 
