@@ -22,7 +22,7 @@ For more information, view WordPress' documentation on them: [[http://codex.word
 
 ## Filters & Actions
 
-If you want to override default Roots functionality for a filter or action, it may be necessary to add a priority (see #211). The 3rd argument to add_filter/add_action is the priority (default is 10).
+If you want to override default Roots functionality for a filter or action, it may be necessary to add a priority (see [#211](https://github.com/retlehs/roots/issues/211)). The 3rd argument to add_filter/add_action is the priority (default is 10).
 
 ```php
 <?php add_action( $tag, $function_to_add, $priority, $accepted_args ); ?>
