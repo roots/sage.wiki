@@ -21,7 +21,7 @@
 
 #### Alternate Web server configuration
 
-Roots adds onto Apache's `.htaccess` for clean URL rewrites. If you're using not using Apache then reference the pages below for the correct server configuration:
+Roots adds onto Apache's `.htaccess` for clean URL rewrites. If you're not using Apache then reference the pages below for the correct server configuration:
 
 * [[Nginx]]
 * [[Lighttpd]]
