@@ -1,3 +1,18 @@
+### 5.1.0: April 14th, 2012
+<ul>
+  <li>Various bugfixes for scripts, stylesheets, root relative URLs, clean URLs, and htaccess issues</li>
+  <li>Added a conditional feed link</li>
+  <li>Temporarily removed Gravity Forms customizations</li>
+  <li>Updated to Bootstrap 2.0.2</li>
+  <li>Updated <code>roots.pot</code> for translations</li>
+  <li>Added/updated languages: Vietnamese, Swedish, Bulgarian, Turkish, Norwegian, Brazilian Portugese</li>
+  <li>Change widgets to use <code>&lt;section&gt;</code> instead of <code>&lt;article&gt;</code></li>
+  <li>Addition of comment-reply script</li>
+  <li>Removed optimized robots.txt</li>
+  <li>HTML5 Boilerplate, Modernizr, and jQuery updates</li>
+</ul>
+
+
 ### 5.0.0: February 5th, 2012
 <ul>
   <li>Removed all frameworks except Bootstrap</li>
