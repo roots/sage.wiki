@@ -33,7 +33,7 @@ function roots_scripts() {
   wp_enqueue_script('roots_plugins');
   wp_enqueue_script('roots_script');
   // additional section to illustrate how to add additional JS files
-  if ( !is_admin() && is_page(array('Home','Design','Writing')) ) {
+  if ( !is_admin() && is_page(array('Page1','Page2','Page3')) ) {
   	wp_register_script('roots_list', ''.$template_uri.'/js/replaceList.js', false, null, false);
   	wp_enqueue_script('roots_list');
   }	
