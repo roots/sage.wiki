@@ -27,12 +27,12 @@ The preferred option of loading additional JavaScript files is through the **inc
 
 ````
 function roots_scripts() {
-  $template_uri = get_template_directory_uri();
+  // more code above here deals with styles
   wp_register_script('roots_plugins', ''.$template_uri.'/js/plugins.js', false, null, false);
   wp_register_script('roots_script', ''.$template_uri.'/js/script.js', false, null, false);
   wp_enqueue_script('roots_plugins');
   wp_enqueue_script('roots_script');
-  // additional section to illustrate how to add additional JS files
+  // additional section to illustrate how to add additional JS files. This one based on a page array.
   if ( !is_admin() && is_page(array('Page1','Page2','Page3')) ) {
   	wp_register_script('roots_list', ''.$template_uri.'/js/replaceList.js', false, null, false);
   	wp_enqueue_script('roots_list');
@@ -41,24 +41,25 @@ function roots_scripts() {
 }
 ````  
 ## How to disable existing CSS styles (such as Bootstrap)
-If you want to remove the default styles that load with Roots, amend the following code in **inc/roots-actions.php**
+If you want to remove the default styles that load with Roots, amend the following code in **inc/roots-scripts.php**
 
 ````
-function roots_get_stylesheets() {
-  $styles = '';
-  $styles .= stylesheet_link_tag('/style.css', 1);
-  //$styles .= stylesheet_link_tag('/bootstrap.css', 1);
+<?php
 
+function roots_scripts() {
+  wp_enqueue_style('roots_style', get_template_directory_uri() . '/css/style.css', false, null);
+  /* wp_enqueue_style('roots_bootstrap_style', get_template_directory_uri() . '/css/bootstrap.css', array('roots_style'), null);
+
+   
   if (BOOTSTRAP_RESPONSIVE) {
-    // $styles .= stylesheet_link_tag('/bootstrap-responsive.css', 1);
+    wp_enqueue_style('roots_bootstrap_responsive_style', get_template_directory_uri() . '/css/bootstrap-responsive.css', array('roots_bootstrap_style'), null);
   }
 
-  // $styles .= stylesheet_link_tag('/app.css', 1);
-
+  wp_enqueue_style('roots_app_style', get_template_directory_uri() . '/css/app.css', false, null);
+  */
+  
   if (is_child_theme()) {
-    $styles .= "\t<link rel=\"stylesheet\" href=\"" . get_stylesheet_uri(). "\">\n";
+    wp_enqueue_style('roots_child_style', get_stylesheet_uri(), array('roots_style'), null);
   }
-
-  echo $styles;
-}
+// more code follows...
 ````
