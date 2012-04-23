@@ -23,7 +23,7 @@ Unlike previous versions of Roots theme, as of v5 there is no theme options page
 define('GOOGLE_ANALYTICS_ID',  'YOUR CODE HERE');
 ````
 ## Adding additional JavaScript files to your theme
-The preferred option of loading additional JavaScript files is through the **inc/roots-scripts.php** file. For example, here we have amended the standard version of the file (as of v.5.0) to illustrate how to add an additional jQuery file, only if not in the Admin area and on a page called 'Page1', 'Page2' or 'Page3':
+The preferred option of loading additional JavaScript files is through the **inc/roots-scripts.php** file. For example, here we have amended the standard version of the file (as of v.5.1) to illustrate how to add an additional jQuery file, only if not in the Admin area and on a page called 'Page1', 'Page2' or 'Page3':
 
 ````
 function roots_scripts() {
