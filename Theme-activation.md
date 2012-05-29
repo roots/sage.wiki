@@ -18,7 +18,7 @@ Instead of the default `/wp-content/uploads/` we tell WordPress to use simply `/
 Roots comes with one navigation by default. We create the menu, automatically set it's location, and then add all current pages to the Navigation.
 
 ## Google Analytics
-Unlike previous versions of Roots theme, as of v5 there is no theme options page within the Wordpress Admin area. Instead, to add your (optional) Google Analytics code, edit this section of the **inc/roots-config.php** file like so: 
+Unlike previous versions of Roots theme, as of v5 there is no theme options page within the Wordpress Admin area. Instead, to add your (optional) Google Analytics code, edit this section of the **inc/config.php** file like so: 
 ````
 define('GOOGLE_ANALYTICS_ID',  'YOUR CODE HERE');
 ````
