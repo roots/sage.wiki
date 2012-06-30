@@ -9,3 +9,7 @@ if (!-e $request_filename) {
 	break;
 }
 ```
+
+(To troubleshoot rewrite rules, you can:  
+Change error log level to debug: `error_log ... debug;`  
+and specify `rewrite_log on;` inside the above if block.)
