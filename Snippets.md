@@ -1,5 +1,6 @@
 * [CSS Tricks WordPress Snippets](http://css-tricks.com/snippets/wordpress/)
 * [Code Collective WordPress Snippets](http://code.hyperspatial.com/category/all-code/wordpress-code/)
+* [Code Snippets from Bill Erickson](http://www.billerickson.net/code/)
 
 ***
 * [New WordPress Power Tips For Template Developers And Consultants](http://www.smashingmagazine.com/2011/05/10/new-wordpress-power-tips-for-template-developers-and-consultants/) (Smashing Magazine, May 2011)
