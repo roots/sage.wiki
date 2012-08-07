@@ -3,11 +3,11 @@ At the top we're including most of the functionality of the theme through separa
 
 Everything defined in functions.php is to add theme support for post thumbnails, menus, and widgets.
 
-### inc/roots-activation.php
+### inc/activation.php
 See [[Theme Activation]]
 
 
-### inc/roots-config.php
+### inc/config.php
 Unlike previous versions of Roots theme, as of v5 there is no theme options page within the Wordpress Admin area. Instead, several configuration settings have been added to the inc/roots-config.php file. These settings include:
 
 * Set your default post excerpt length
@@ -15,7 +15,7 @@ Unlike previous versions of Roots theme, as of v5 there is no theme options page
 * Set default classes
 * Enable and Set your Google Analytics ID
 
-### inc/roots-cleanup.php
+### inc/cleanup.php
 
 #### Root relative URLs
 Instead of seeing `http://sitename.com/` all over your source we've made mostly everything root relative
@@ -52,7 +52,7 @@ We also:
 * only keep up to 5 post revisions to avoid DB bloat
 * allow more tags in TinyMCE including `<iframe>`
 
-### inc/roots-htaccess.php
+### inc/htaccess.php
 
 If your `.htaccess` file isn't writable we throw an admin notice. We also include [most of] the HTML5 Boilerplate `.htaccess` file.
 
@@ -63,14 +63,14 @@ If your `.htaccess` file isn't writable we throw an admin notice. We also includ
 * `/wp-content/plugins/` rewrites to `/plugins/`
 
 
-### inc/roots-hooks.php
+### inc/hooks.php
 Read about Hooks, Actions and Filters at the [WordPress Codex](http://codex.wordpress.org/Plugin_API#Hooks.2C_Actions_and_Filters)
 
-### inc/roots-actions.php
+### inc/actions.php
 Read about Hooks, Actions and Filters at the [WordPress Codex](http://codex.wordpress.org/Plugin_API#Hooks.2C_Actions_and_Filters)
 
-### inc/roots-widgets.php
+### inc/widgets.php
 You can put your custom widgets in this file. Currently we've included just a vCard widget (which used to be hardcoded into `footer.php`)
 
-### inc/roots-custom.php
+### inc/custom.php
 Place your custom functions in this file
