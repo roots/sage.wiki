@@ -5,10 +5,14 @@ This is just an example on how to get the [Foundation Gem](http://foundation.zur
 (You obviously will need to have both compass and the foundation gems installed and rolling for this to work.)
 
 First check-out the latest revision of the Roots theme from github (if you do this on an existing customized Roots folder.
-Now make sure you are in the root of the Roots and run the following command.
-
+Now make sure you are in the root of the Roots and...
+If Zurb-foundation is version 2.2, run the following command.
 ```
 compass init --sass-dir sass --css-dir css/foundation --images-dir img --javascripts-dir js/foundation -r ZURB-foundation --using ZURB-foundation --force
+```
+If Zurb-foundation is version 3, run the following command.
+```
+compass init --sass-dir sass --css-dir css/foundation --images-dir img --javascripts-dir js/foundation -r zurb-foundation --using foundation --force
 ```
 
 it does the following actions (this is a copy of what's printed on the screen after running the command, don't try to run this as commands):
@@ -74,7 +78,6 @@ And finally edit the inc/roots-actions.php file and comment line 151 to 158.
 You can now run the compass watch command in the Roots folder and edit the sass/app.css file.
 
 NB: This is an early documentation, if you find anything that breaks with those steps please update this page accordingly.
-
 
 
 
