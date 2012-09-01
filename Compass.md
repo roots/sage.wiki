@@ -1,7 +1,7 @@
 Using Roots with compass is no special case, you only have to use the regular compass command.
 The first place you'd want to look is the [Compass Documentation](http://compass-style.org/help/).
 
-This is just an example on how to get the [Foundation Gem](http://foundation.zurb.com/docs/gems.php) and compass installed in Roots.
+This is just an example on how to get the [Foundation Gem](http://foundation.zurb.com/docs/gem-install.php) and compass installed in Roots.
 (You obviously will need to have both compass and the foundation gems installed and rolling for this to work.)
 
 First check-out the latest revision of the Roots theme from github (if you do this on an existing customized Roots folder.
