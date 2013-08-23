@@ -1,3 +1,3 @@
-Please refer to the bundled documentation in repository or download.
+Please refer to the documentation found at http://roots.io/docs/
 
-For general questions, you may find the Roots Google group useful: http://groups.google.com/group/roots-theme 
+For general questions, you may find the Roots Discourse useful: http://discourse.roots.io/
